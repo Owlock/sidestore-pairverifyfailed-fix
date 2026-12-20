@@ -1,6 +1,8 @@
 # SideStore + LiveContainer — recuperación de PairVerifyFailed
 
-Guía basada en un caso real del error `Handshake failed: RemotePairing(PairVerifyFailed)` al renovar apps. Los resultados pueden variar.
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/owlockgta)
+[![PayPal](https://img.shields.io/badge/PayPal-Donate-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.com/paypalme/owlockgta)
+[![Binance Pay](https://img.shields.io/badge/Binance%20Pay-Support-F3BA2F?style=for-the-badge&logo=binance&logoColor=black)](https://app.binance.com/uni-qr/TBFvSGNT)Guía basada en un caso real del error `Handshake failed: RemotePairing(PairVerifyFailed)` al renovar apps. Los resultados pueden variar.
 
 [English version](README.md)
 
